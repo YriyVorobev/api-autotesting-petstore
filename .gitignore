@@ -1,0 +1,19 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# environment variables
+.env
+
+# allure
+allure-results/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
