@@ -1,5 +1,6 @@
 import allure
 from faker import Faker
+
 faker = Faker()
 
 
